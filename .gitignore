@@ -1,0 +1,4 @@
+*.log
+temp-passwords-*.csv
+leaver-backups/
+inventory*.csv
