@@ -1,0 +1,4 @@
+FirstName,LastName,Department,Title,OU,Groups
+Ali,Khan,Finance,Accountant,"OU=Finance,OU=Staff,DC=lab,DC=local",GG-Finance;GG-Printers-Floor2
+Sara,Ahmed,HR,HR Officer,"OU=HR,OU=Staff,DC=lab,DC=local",GG-HR
+Omar,Farooq,IT,Service Desk Analyst,"OU=IT,OU=Staff,DC=lab,DC=local",GG-IT;GG-RemoteSupport
